@@ -1,0 +1,12 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+.cxx/
+*.jks
+*.keystore
+keystore.properties
+app/schemas/
+dist/*
+!dist/VERIFICATION.md
+!dist/SHA256.txt
